@@ -14,7 +14,8 @@ const BASE = process.env.FEU_DOWNLOAD_BASE || 'https://feush.com/descargas';
 const MAX_BYTES = 64 * 1024 * 1024;
 // La misma llave pública con la que la app y `feu update` comprueban las versiones
 const PUBLIC_KEY_B64 =
-  'dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDFCNEE3NUM1MTI3RENCQzYKUldUR3kzMFN4WFZLRzhtaFRsRGlzTzJRbnQrQmt3M2MycGhLNWc2ODQ3N2syYXNaTFR5MjZZaGwK';
+  'dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDFCNEE3NUM1MTI3RENCQzYK' +
+  'UldUR3kzMFN4WFZLRzhtaFRsRGlzTzJRbnQrQmt3M2MycGhLNWc2ODQ3N2syYXNaTFR5MjZZaGwK';
 
 function log(message) {
   process.stderr.write(`feush-mcp: ${message}\n`);
