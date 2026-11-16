@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "com.feush/feush",
+  "title": "FeuSh",
+  "description": "Run commands, take screenshots and move files on another computer by its 9-digit number, with the owner's approval.",
+  "websiteUrl": "https://feush.com",
+  "repository": {
+    "url": "https://github.com/reeenatamc/feush-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0-beta.7",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "feush-mcp",
+      "version": "0.2.0-beta.7",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "FEU_PASSWORD",
+          "description": "Session key the other person gives you, so it never goes into the chat (optional)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

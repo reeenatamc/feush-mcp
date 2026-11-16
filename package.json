@@ -1,0 +1,46 @@
+{
+  "name": "feush-mcp",
+  "version": "0.2.0-beta.7",
+  "description": "FeuSh MCP server: let Claude Code, Cursor, Codex or any MCP agent run commands, take screenshots and move files on another computer, by a 9-digit number, with the owner's approval.",
+  "mcpName": "com.feush/feush",
+  "bin": {
+    "feush-mcp": "bin/feush-mcp.js"
+  },
+  "files": [
+    "bin/feush-mcp.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "remote-access",
+    "remote-support",
+    "remote-terminal",
+    "anydesk-alternative",
+    "teamviewer-alternative",
+    "claude-code",
+    "cursor",
+    "codex",
+    "ai-agent",
+    "it-support",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "homepage": "https://feush.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reeenatamc/feush-mcp.git"
+  },
+  "bugs": {
+    "email": "hello@feush.com"
+  },
+  "license": "MIT",
+  "author": "FeuSh <hello@feush.com> (https://feush.com)"
+}
