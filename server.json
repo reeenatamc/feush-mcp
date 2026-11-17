@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "com.feush/feush",
   "title": "FeuSh",
-  "description": "Run commands, take screenshots and move files on another computer by its 9-digit number, with the owner's approval.",
+  "description": "Let your AI run commands, screenshots and files on another computer, with the owner's approval.",
   "websiteUrl": "https://feush.com",
   "repository": {
     "url": "https://github.com/reeenatamc/feush-mcp",
