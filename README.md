@@ -12,6 +12,8 @@ Agent:   exec → Get-Printer, Get-Service Spooler, Get-PrintJob …
 
 [Website](https://feush.com) · [Docs](https://feush.com/docs) · [Download](https://feush.com) · [Pricing](https://feush.com/pricing) · [Español](README.es.md)
 
+[![reeenatamc/feush-mcp MCP server](https://glama.ai/mcp/servers/reeenatamc/feush-mcp/badges/score.svg)](https://glama.ai/mcp/servers/reeenatamc/feush-mcp)
+
 ## Install
 
 You need Node.js 18 or later. The first run downloads the official `feu` command from feush.com and checks its signature. If `feu` is already installed, it uses that.
